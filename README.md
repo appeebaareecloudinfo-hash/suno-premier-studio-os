@@ -62,7 +62,7 @@ Audio files and the library database use an OS-specific Music directory, such as
 
 ## Account access and security
 
-This is an independent integration developed by Sialki Labs, not a claim of endorsement by Suno. It connects to remote services and is not air-gapped.
+Sialki Labs develops this integration independently. No endorsement by Suno is implied. It connects to remote services and is not air-gapped.
 
 - Use only accounts and material you are authorized to access.
 - Review Suno's terms, plan restrictions, and rights associated with generated content.
@@ -77,4 +77,4 @@ Report vulnerabilities privately using [SECURITY.md](SECURITY.md). Use [Issues](
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development and review expectations and [ROADMAP.md](ROADMAP.md) for areas of potential work.
 
 **Created by:** George AK Neihsial, Sialki Labs.  
-**Project and business enquiries:** [george.ak@inmytongue.org](mailto:george.ak@inmytongue.org)
+**Project and business enquiries:** [hello@sialki.com](mailto:hello@sialki.com)
